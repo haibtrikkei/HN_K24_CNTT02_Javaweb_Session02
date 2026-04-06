@@ -1,0 +1,43 @@
+
+
+1. Sử dụng Bootstrap trong project String Web MVC
+	- Là 1 plugin
+	- Vào Setting của Project chọn Plug in
+	- Tab MarketPlace gõ: Bootstrap
+	- Cài đặt Bootstrap 4 (Restart lại IDE để nhận bootstrap)
+
+	* Sử dụng bootstrap trong 1 trang view:
+	Xoá hết trang view: Gõ b4 + CTRL + Space -> Enter là được
+	
+* Xử lý Unide code với ứng dụng Spring web mvc
+- Vào file WebInit thêm vào phần code override method: getServletFilters()
+	(Alt + Insert -> Override Method -> Chọn getServletFilters())
+
+
+2. Sử dụng JSTL vào trang .jsp
+	- JSTL: Viết tắt của  Java Standard Tag Library
+		-> Sử dụng các thẻ trong thư viện jstl để hiển thị hoặc điều khiển dữ liệu
+		trong các view của java
+		-> Hay sử dụng các thẻ cơ bản: Nằm trong bộ thư viện core (jstl core)
+				<c:forEach var="p" items="${listProducts}">
+					<tr>
+						<td>${p.proId}</td>
+						<td>${p.proName}</td>
+					</tr>
+				</c:forEach>
+		
+			-> listProducts là 1 thuộc tính của model  
+			-> Bên controller sẽ là: model.addAttribute("listProducts", listProducts);
+		Thẻ: <c:if test="...">
+				...
+			 </c:if>
+			
+		* Định dạng số, ngày tháng, chuyển đổi ngôn ngữ:
+			Sử dụng thư viện formatting của jstl (jstl fmt)
+	* Thêm thư viện jstl vào trong project:
+		// Source: https://mvnrepository.com/artifact/jakarta.servlet.jsp.jstl/jakarta.servlet.jsp.jstl-api
+		implementation("jakarta.servlet.jsp.jstl:jakarta.servlet.jsp.jstl-api:3.0.2")
+		// Source: https://mvnrepository.com/artifact/org.glassfish.web/jakarta.servlet.jsp.jstl
+		runtimeOnly("org.glassfish.web:jakarta.servlet.jsp.jstl:3.0.1")
+		
+		-> 1 thư viện có chữ api, 1 thư viện không có chữ api

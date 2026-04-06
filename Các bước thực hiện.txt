@@ -1,0 +1,9 @@
+
+Bước 1: Cấu hình 1 dự án Spring Web MVC (theo session 01)
+
+Bước 2:
+	Thêm các thư viện:
+		- Bootstrap
+		- Thư viện JSTL (2 thư viện: có api, không có api)
+
+	1. Tạo class để chứa dữ liệu (Tạo trong model)
